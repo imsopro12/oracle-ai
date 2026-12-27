@@ -169,7 +169,7 @@ class _HomeState extends State<Home> with TickerProviderStateMixin {
     if (!mounted) return;
     setState(() => busy = false);
     await saveChat();
-    if (ok && mic) await say(reply['text']!);
+    if (ok) await say(reply['text']!);
     listen();
   }
 
